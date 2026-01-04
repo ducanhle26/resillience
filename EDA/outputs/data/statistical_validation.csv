@@ -1,0 +1,5 @@
+test,statistic,p_value,reject_null,interpretation
+Poisson Distribution Chi-Square,,,,Cannot reject Poisson
+One-Way ANOVA (CMI by Voltage Level),9.559109855494954,3.917149959641489e-09,True,Significant difference
+Chi-Square (Equipment × Cause),292483.22651851206,0.0,True,Significant association
+Mann-Kendall Trend Test,1503.0,6.537227426051118e-09,True,Significant increasing trend
